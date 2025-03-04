@@ -29,3 +29,13 @@ Para los amantes de los arcades, la Neo Geo era el sueño hecho realidad. Potent
 
 ### Otras Consolas
 No todo fue SNES y Mega Drive. Hubo otras apuestas como la TurboGrafx-16, que tuvo más éxito en Japón, y la Sega CD, un intento de mejorar la Mega Drive con juegos en CD, aunque con malos resultados.
+
+
+| Consola                   | Imagen |
+|---------------------------|--------|
+| Super Nintendo Entertainment System (SNES) | ![SNES](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Nintendo-Super-Famicom-Set-FL.png/1920px-Nintendo-Super-Famicom-Set-FL.png) |
+| Sega Mega Drive / Genesis | ![Mega Drive](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Sega-Mega-Drive-EU-Mk1-wController-FL.jpg/1920px-Sega-Mega-Drive-EU-Mk1-wController-FL.jpg) |
+| Neo Geo AES              | ![Neo Geo AES](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png) |
+| TurboGrafx-16 / PC Engine | ![TurboGrafx-16](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/PC-Engine-Console-Set.jpg/1920px-PC-Engine-Console-Set.jpg) |
+| Philips CD-i             | ![Philips CD-i](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/CD-i-910-Console-Set.jpg/1920px-CD-i-910-Console-Set.jpg) |
+| Amiga CD32               | ![Amiga CD32](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Amiga-CD32-wController-L.jpg/1920px-Amiga-CD32-wController-L.jpg) |
