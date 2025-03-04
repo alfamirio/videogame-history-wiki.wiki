@@ -31,3 +31,10 @@ Nintendo decidió salirse de la competencia por la potencia y apostó por la inn
 
 ### Otras Consolas
 No todo fue PS3, Xbox 360 y Wii. En el mundo portátil, la Nintendo DS y la PlayStation Portable (PSP) hicieron lo suyo. La DS triunfó con sus dos pantallas y un catálogo bestial, mientras que la PSP se destacó por su potencia y juegos como *God of War: Chains of Olympus*.
+
+
+| Consola                   | Imagen |
+|---------------------------|--------|
+| PlayStation 3            | ![PlayStation 3](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/PS3Versions.png/1024px-PS3Versions.png) |
+| Xbox 360                 | ![Xbox 360](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Xbox-360-S-and-E.png/1920px-Xbox-360-S-and-E.png) |
+| Nintendo Wii             | ![Nintendo Wii](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Wii_console.png/1024px-Wii_console.png) |
